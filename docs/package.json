@@ -44,11 +44,11 @@
     "@types/react": "19.3.2",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "jsdom": "31.0.1",
     "pnpm": "12.6.0",
     "typescript": "7.0.2",
-    "vitest": "5.1.1",
+    "vitest": "5.1.2",
     "vitest-axe": "0.1.0",
     "webpack": "5.113.0"
   },
