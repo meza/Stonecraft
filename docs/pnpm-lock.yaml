@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@docusaurus/core':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
       '@docusaurus/plugin-content-blog':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
       '@docusaurus/preset-classic':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
       '@fortawesome/fontawesome-svg-core':
         specifier: 7.3.1
         version: 7.3.1
@@ -55,14 +55,14 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@docusaurus/module-type-aliases':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@docusaurus/tsconfig':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(typescript@7.0.2)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(typescript@7.0.2)
       '@docusaurus/types':
-        specifier: 4.0.0-canary-7110
-        version: 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+        specifier: 4.0.0-canary-7130
+        version: 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@testing-library/dom':
         specifier: 10.4.2
         version: 10.4.2
@@ -1180,12 +1180,12 @@ packages:
       search-insights:
         optional: true
 
-  '@docusaurus/babel@4.0.0-canary-7110':
-    resolution: {integrity: sha512-rsgDJ6CmR6cLEC+CD+a2R9lO6Dw7hpXIydfUXQKSAv60Hl8oP3ooUXBYYsLM2iHJShU5SGmzbGspLLtZpsKmQw==}
+  '@docusaurus/babel@4.0.0-canary-7130':
+    resolution: {integrity: sha512-/+QL9BhwSmnUvDsg2Lctv1ujlmC50x1hK4QX+Wae9L4njtwgKj8E0XLcUWko7gb/+/MJFuhj4q34yfvgAt/18A==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/bundler@4.0.0-canary-7110':
-    resolution: {integrity: sha512-+49fEBjZFBYxiDt/6n+0VGHoiJVdKP+MNaRh2AMb9l5QjbFXQfqiewKLxi0kRbfTyblGRWEQtLPM8MAC5pDoHg==}
+  '@docusaurus/bundler@4.0.0-canary-7130':
+    resolution: {integrity: sha512-nOTfccddJRRYd/UZtzCVyBu5PNs1e4wIKPpIEbhrNJXWgJ2OGV8vwJfpAQPI35b1D+Xj6YAPQ0emD/pntWEY9w==}
     engines: {node: '>=26.13'}
     peerDependencies:
       '@swc/core': ^1.16.2
@@ -1193,8 +1193,8 @@ packages:
       '@swc/core':
         optional: true
 
-  '@docusaurus/core@4.0.0-canary-7110':
-    resolution: {integrity: sha512-+1XoxV4gpp/cwndOyvAvyWOrXfu2wyc2Th6QFbnK0BzoG//+uhk06eQ4eRrrtx0XVaCauvjtvqH0tCbWulU/fg==}
+  '@docusaurus/core@4.0.0-canary-7130':
+    resolution: {integrity: sha512-GPvRNCplzeQsN9ygBK8pIymKJSp3ntp0u2M7QWelLbQQTe4Q9KEXiv0kahIs/5Q7iCbk+SEMAkVPg2FWhQx1WQ==}
     engines: {bun: '>=1.4.3', node: '>=26.13'}
     hasBin: true
     peerDependencies:
@@ -1202,93 +1202,97 @@ packages:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/fs@4.0.0-canary-7110':
-    resolution: {integrity: sha512-c64ykarUXl/ikn/JjrzyPlq9JQ6GcSQjb1dDbw6GZPHYcYrNnsgM35nIBqlPN0oaSuuEiAKY5nVci+jva4mO6Q==}
+  '@docusaurus/fs@4.0.0-canary-7130':
+    resolution: {integrity: sha512-OruxLZ8rvSi4zVKEadAPSNQHSslESJ53QwFiJqcSj2Xe/+jYvxp1pp/w5ZPRWQ0NzYFtqvwWxY9L1TfnqWQdVA==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/glob@4.0.0-canary-7110':
-    resolution: {integrity: sha512-gEl7CMZCREEZTaIExeeS/3Dx03jH4VRrvRXkV9nBnaYYWuUsPpMf7j8F/qLqu/o1VB/yztwKYy6w1hjRqr23pA==}
+  '@docusaurus/glob@4.0.0-canary-7130':
+    resolution: {integrity: sha512-8kb712cRHTKoXRuZPzIZlbFoulsmQa6kouMRuK75sYTs3sowbg27KvR8UfnfE2kTAhN55wnoQdSVydueaBcByg==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/logger@4.0.0-canary-7110':
-    resolution: {integrity: sha512-vZwV4I88fhVD2/XIlAG9K0pCeyCTYtwf2L80qkdwMIwsLIBESomSR6duT3G6VyQMybiiwN3pWDmcYFpApaO+Qw==}
+  '@docusaurus/infima@4.0.0-canary-7130':
+    resolution: {integrity: sha512-oOUKbnRG+aYO6xlQgueRirkMVyqYnHKZxKuON6G2nquUompClqL5vQhto30yjLC5PzyiQV7T5Coc5lW/1gIdOw==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/mdx-loader@4.0.0-canary-7110':
-    resolution: {integrity: sha512-tmF39l641aPFqo5Iwud23PKlxIfZjuwGcSy3A4Pa5OJuB3F3QFebc/oBJ8WDQQGut6Y+bVKd7rjf35FMaALx5Q==}
+  '@docusaurus/logger@4.0.0-canary-7130':
+    resolution: {integrity: sha512-T+orrMiHq0uGK4lIxnKJpGk+h8MYFwWEMouvWEx11xoj6B2iAnbUFPpeMDg2Zr/mW4V55Oi5oI89yAQgOO7feQ==}
     engines: {node: '>=26.13'}
-    peerDependencies:
-      react: ^19.3.0
-      react-dom: ^19.3.0
 
-  '@docusaurus/module-type-aliases@4.0.0-canary-7110':
-    resolution: {integrity: sha512-XLIbMgp83DSZlpRwysLYdcoQkRQeG09g1d93viW7g7QYc/F8GZFAreRrcc9VZUA0of5fDnZjMxwi1sgtY2OJQQ==}
-    peerDependencies:
-      react: ^19.3.0
-      react-dom: ^19.3.0
-
-  '@docusaurus/plugin-content-blog@4.0.0-canary-7110':
-    resolution: {integrity: sha512-0W4heTVTwSycAhau0VWBHy0fI5H3eIsG3k0/rGlr+RXX5csc11kNCMyNxXHee258lW97ZsmelC32bt9pdYoyTQ==}
+  '@docusaurus/mdx-loader@4.0.0-canary-7130':
+    resolution: {integrity: sha512-OMojUTU4TaN67CrAfEBKlRmoowZmkUsJJQdpjKDMo3XchH9tANfsy9IaQr8M8oOFtKz0w0zNX1UnqXrlBxixuQ==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-content-docs@4.0.0-canary-7110':
-    resolution: {integrity: sha512-61JEZXn3u6tCq2LqrsHFq13DIeNNJX4qnxnbwq2hBbR7PEeIqlvJlHeBXpyrbx7iyp4YBJJKllR2AjGP2XXSlA==}
+  '@docusaurus/module-type-aliases@4.0.0-canary-7130':
+    resolution: {integrity: sha512-DsjFyLsVf3rAU1b0dlRsuJn1s8EINCFLO+Pu17WD7b1z0OpTOa76joZ25vInutfZtXHZcHbkFTd0AFQJav9NWQ==}
+    peerDependencies:
+      react: ^19.3.0
+      react-dom: ^19.3.0
+
+  '@docusaurus/plugin-content-blog@4.0.0-canary-7130':
+    resolution: {integrity: sha512-Pnnk5eq6AZLjpGjNBcHWR2UQ1CxyramlrGFz4Bx30GYs7QwrprinZ49hz5lbR3vCijoq71mxzc6evAdLP2OQnw==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-content-pages@4.0.0-canary-7110':
-    resolution: {integrity: sha512-3bbwt0wgAR9UvgGKli55lMMaKCCUuSvzCYi6+v3q1r0rw+pqCGBE475xJhiNPQmc0X6sPExBJ8ZytChzFb7wjQ==}
+  '@docusaurus/plugin-content-docs@4.0.0-canary-7130':
+    resolution: {integrity: sha512-5vkQ3GYLg2At539EsrDowZpnNIx5q++sNY9uxuTfJ2jutFk6rI+So0nL0KoIbHQ5K5pZDxEO6A7N+NQ0MoYv4g==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-css-cascade-layers@4.0.0-canary-7110':
-    resolution: {integrity: sha512-ppX7fu21sViTg1DUYH7/0fbJu8enZtOzGFmBXeaGeSX+KRrKNHk+KLI30BY9E4Lbk/0ybwhMPRubxVbQVVaq/A==}
-    engines: {node: '>=26.13'}
-
-  '@docusaurus/plugin-debug@4.0.0-canary-7110':
-    resolution: {integrity: sha512-tK94mTsETTDSFMF8xIptbU3uT1aOB69zlPABbHs+Hicb9ZKyaPcBK19m1zuTOArlKEE3oBiS/Lqa1KJuBzbBNA==}
+  '@docusaurus/plugin-content-pages@4.0.0-canary-7130':
+    resolution: {integrity: sha512-FFesjre9zhIwVLKPTn0k5E19est45/igVTPUvCuToNyqmEAcPtCey1s3YmAMkIbi+DU+qNip+gbh0QJq/vqmqQ==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-google-gtag@4.0.0-canary-7110':
-    resolution: {integrity: sha512-oKdZFtuRnkW0N1e5FPapLJF9bHK7XQKKIe/8W+iEQGhBkrc97CVee1syFTTOeTtXZVQxQUq0s2Qg8RPXrcKRgw==}
+  '@docusaurus/plugin-css-cascade-layers@4.0.0-canary-7130':
+    resolution: {integrity: sha512-XS1/pwkD96u+J9UuPOctxVu8enR/gxiMUeS3g/WNokF26eiDrkvVwi6ToMKv/ezFL/658m9ZEjesNuCuU0bwFQ==}
+    engines: {node: '>=26.13'}
+
+  '@docusaurus/plugin-debug@4.0.0-canary-7130':
+    resolution: {integrity: sha512-zmsYhksb7PqLSQaMiYP0QrfwJsmcEpd9TD657flPHWZyfW2E1u6ZzcZhAobiTXYvYdDCa39XTG8ORCa1pJLmWQ==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-google-tag-manager@4.0.0-canary-7110':
-    resolution: {integrity: sha512-ZcXLyWWR7zo5za40+UAmWYuS5OpLjb8VeYuHB02B+twavzlu5Gg85gIt8m+hwyG3xrhldTuPFj07jg0oP1/s5Q==}
+  '@docusaurus/plugin-google-gtag@4.0.0-canary-7130':
+    resolution: {integrity: sha512-EhYqT+hF021fC3OHMF7iXym4Z0NWzQLM21kMKNZFvUNt9W/A0j7eQHiTZNhzpM5j4YQeZQvyWY9zK/7Sr1RlyA==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-sitemap@4.0.0-canary-7110':
-    resolution: {integrity: sha512-Xzy0cXaTTBlhu4SSqlImh29XExE4nO9vFPk0pAmDaVhjIDWcW1O2ybS8yLAjdfg5/OMEqeDZPgsER9v+r/GAFQ==}
+  '@docusaurus/plugin-google-tag-manager@4.0.0-canary-7130':
+    resolution: {integrity: sha512-sssH0OcHvBJlM7CsbIZtBG8uW6AaEMOxiKeE6GLhFL3Sn+8R2qccn3EDX4YSSNNIL3p3ZTYo1mQHVZN/QMYIqA==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/plugin-svgr@4.0.0-canary-7110':
-    resolution: {integrity: sha512-5oVLdZiXuWGS1hyrxs0KeKVk59U+iTaPCQ1igV5Po1I3+10sEKI97O9bxYWm7KRMU+ssxF6jCA1hasJ2V8PH0w==}
+  '@docusaurus/plugin-sitemap@4.0.0-canary-7130':
+    resolution: {integrity: sha512-9yQVEUtWFOSXxKhm4ZPp2hsiJaZ6y8gHKoleT3AoE6yyNVVu4p0AH64ZisztqRCpkL9MYLugVilNLqWBql6zwg==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/preset-classic@4.0.0-canary-7110':
-    resolution: {integrity: sha512-bKo1/+mWOUDjnB8OZMQAm1YQGR7hPWvlbZQqpYaXDpbU0sANeRiyeKevZL7C3vS4bgmB0tlTOI9KvkwdHtF33A==}
+  '@docusaurus/plugin-svgr@4.0.0-canary-7130':
+    resolution: {integrity: sha512-OmOC5v7JQRnaDseQOuv7Lqw92p1BrTaT5UilPH1AnfiGKoAPcKTRimpz1TLtOTkIAkb5h0JDgBZl1a7h3XTMxA==}
+    engines: {node: '>=26.13'}
+    peerDependencies:
+      react: ^19.3.0
+      react-dom: ^19.3.0
+
+  '@docusaurus/preset-classic@4.0.0-canary-7130':
+    resolution: {integrity: sha512-JzUPqousH7UgXAhJX7D7MfayWGUCvouz3RrB2IueIqcPO9QSFGq3/B9t91aXrd/+Ul9S8tRILkPr5+3kDTEI7A==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
@@ -1299,52 +1303,52 @@ packages:
     peerDependencies:
       react: '*'
 
-  '@docusaurus/theme-classic@4.0.0-canary-7110':
-    resolution: {integrity: sha512-Jnk98qdE+oKCFDqH5gbX06NVBQN4zXlWiN3alNm6udAn3K/g6XCeH+qaEQbBmd/U9nuhPpGKxK/ea5+csjAa6A==}
+  '@docusaurus/theme-classic@4.0.0-canary-7130':
+    resolution: {integrity: sha512-vf1JbUqEQxPReX5lZPkr4Y2jyXWTDtGOmtwMnC03zapnmNfBpkaLyUsCE8HVguNfQJJHaEAOosaUQaqkNlGoNQ==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/theme-common@4.0.0-canary-7110':
-    resolution: {integrity: sha512-IjhBodgOTFrCOUHOmzTx68kvZFvtQRPMhr6p/c86HwEjmS8cOkMsdeMOu53V8vfKRqnimrUVQ9F93n/bAyor2A==}
+  '@docusaurus/theme-common@4.0.0-canary-7130':
+    resolution: {integrity: sha512-3msyD1IyL5lDLX2cpHZmR2FUBjbRGSaNz4AIS8MBxnlNvI2V6laHDwW+6bL0Ulo3Xc73TQhH8b8wF9lKgKiOLg==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/theme-search-algolia@4.0.0-canary-7110':
-    resolution: {integrity: sha512-eW7EnMGhRe3mBz9I8Y8qrDvCGIic42JtMj3U1WBKlBUYNQ37pVsilcV9XmSCjPACgRVmzZCoALdci2PTNf3DNA==}
+  '@docusaurus/theme-search-algolia@4.0.0-canary-7130':
+    resolution: {integrity: sha512-a0z0bhagHWCYFhEIEkF3fXCNHfAb/MWDF9Ctng+Rwp9UUjDbIPy0YHJnD1/Ca2Lw4xkN8sJsalI3MUQzR85IMw==}
     engines: {node: '>=26.13'}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/theme-translations@4.0.0-canary-7110':
-    resolution: {integrity: sha512-kUQPBgK/8WA/RlV52yf9i2xiQYIID+/xQI9FqbO3Rf/jxmnZKsJ7HZ235Uovw9a8bD0CqptQqUpYiA14eTIU7w==}
+  '@docusaurus/theme-translations@4.0.0-canary-7130':
+    resolution: {integrity: sha512-wPLDQhMU0lx7erg+IeT3FIWkpj69iaQY546oYDfsbVKRGbcqN1EtiajeUS+Qvwv/nsjRsSoy487znnFiR5WWNg==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/tsconfig@4.0.0-canary-7110':
-    resolution: {integrity: sha512-JkUqVRLeHa2/2XMzMqlaim7vTXK8hfx7LT34d6Q/PZXk3Y4LRtRvXzxKvX4lWtfMQpjpDWG1Gm6KZF7eiju6Vw==}
+  '@docusaurus/tsconfig@4.0.0-canary-7130':
+    resolution: {integrity: sha512-VVwm/o8CWuYqqoa4rrOZ6VMJQVX8M8JmwK9N2pvq1FlL2AkzTOfT6e9NoKk6YSXxsp22fNv9dgFk0CLNooom9g==}
     peerDependencies:
       typescript: '>=6.0'
 
-  '@docusaurus/types@4.0.0-canary-7110':
-    resolution: {integrity: sha512-LHRMiNCccr9zJkna/ZQx6wO+R6oq6Lcp325Q1s0efWEhCyqXv0E3ascpPASlf5yxNoeNgnpWPsSjmYjWIiSbjQ==}
+  '@docusaurus/types@4.0.0-canary-7130':
+    resolution: {integrity: sha512-8wrQQjW6UBOp2Ghq8JrgYangrBCMoBfR21VZDTKnDc47Fxp/EcjHUAMF4OAxt1a2XtwyDCvlDD4UrajDi3npzA==}
     peerDependencies:
       react: ^19.3.0
       react-dom: ^19.3.0
 
-  '@docusaurus/utils-common@4.0.0-canary-7110':
-    resolution: {integrity: sha512-1dsL2CzF3bHIHMM3yBs0yLNYUOj5seiX4/fBWlOcl8iHufPyX89XMuFZE141WvFdzxQS33K0FiO6XC64VKXW3Q==}
+  '@docusaurus/utils-common@4.0.0-canary-7130':
+    resolution: {integrity: sha512-tLkfBe0moRyig9CqHwcqWHpYF7ZiXFE5m+MoCVzNvSeAK/XfzNYMMV+cmZv2lPShdUAPqzok6WfRrbcDpR2f6w==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/utils-validation@4.0.0-canary-7110':
-    resolution: {integrity: sha512-erb/3xnBnSRMybkvyafruCnS0fkk/gUG5u4YDDYC35w7QSh8D0EWJpW9P88lPLBCxUcerWiZhidFCJEAW18aCw==}
+  '@docusaurus/utils-validation@4.0.0-canary-7130':
+    resolution: {integrity: sha512-Zs+ANOM8r6d4xtlByrChRRJTnWcImLjXESyfkdVRzXCGWQ8wBIuZiDJnE0glAUxfdwKbEQRg1XGRXHTB51FsbA==}
     engines: {node: '>=26.13'}
 
-  '@docusaurus/utils@4.0.0-canary-7110':
-    resolution: {integrity: sha512-t67dR4NoItLj7GhoK3R5L24X2tI/7Brf6nxJpXQJLvSBNjWrqL5iIr5H+A/zbo+lcNSA/sQpapNBNijKdL5I1Q==}
+  '@docusaurus/utils@4.0.0-canary-7130':
+    resolution: {integrity: sha512-TNbWw9q9L4SrsMMUlv4gNgTV5/hRrMj8ZpxPw2wlmO2e7THKrXJo/PQ1Xk2lwvLZxvZJlM5y6o9DmdEoiZxVqA==}
     engines: {node: '>=26.13'}
 
   '@emnapi/core@2.0.0-beta.2':
@@ -2241,9 +2245,6 @@ packages:
   '@types/react-router@5.1.20':
     resolution: {integrity: sha512-jGjmu/ZqS7FjSH6owMcD5qpq19+1RS9DeVRqfl1FeBMxTDQAGwlMWOcs52NDoXaNKyG3d1cYQFMs9rCrb88o9Q==}
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
-
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
@@ -2562,9 +2563,6 @@ packages:
   anymatch@3.1.3:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
-
-  arg@5.0.2:
-    resolution: {integrity: sha512-PYjyFOLKQ9y57JvQ6QLo8dAgNqswh8M1RMJYdQduT6xbWSgK36P/Z/v+p888pM69jMMfS8Xd8F6I1kQ/I9HUGg==}
 
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
@@ -3452,10 +3450,6 @@ packages:
   indent-string@4.0.0:
     resolution: {integrity: sha512-EdDDZu4A2OyIK7Lr/2zG+w5jmbuk1DVBnEwREQvBzspBJkCEbRa8GxU1lghYcaGJCnRWibjDXlq779X1/y5xwg==}
     engines: {node: '>=8'}
-
-  infima@0.2.0-alpha.45:
-    resolution: {integrity: sha512-uyH0zfr1erU1OohLk0fT4Rrb94AOhguWNOcD9uGrSpRvNB+6gZXUoJX5J0NtvzBO10YZ9PgvA4NFgt+fYg8ojw==}
-    engines: {node: '>=12'}
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -4881,9 +4875,9 @@ packages:
   sisteransi@1.0.5:
     resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
-  sitemap@9.0.1:
-    resolution: {integrity: sha512-S6hzjGJSG3d6if0YoF5kTyeRJvia6FSTBroE5fQ0bu1QNxyJqhhinfUsXi9fH3MgtXODWvwo2BDyQSnhPQ88uQ==}
-    engines: {node: '>=20.19.5', npm: '>=10.8.2'}
+  sitemap@10.0.0:
+    resolution: {integrity: sha512-KSjl4H4KBEnGX5KXgzInPAycdOFhwLar0EmksDcYn6NqW2O+zLiMGeV2THE6tpuv3LCVdv+6xsSo2SWLGaBDKw==}
+    engines: {node: '>=22.22.1', npm: '>=10.8.2'}
     hasBin: true
 
   skin-tone@2.0.0:
@@ -6758,7 +6752,7 @@ snapshots:
       - '@algolia/client-search'
       - algoliasearch
 
-  '@docusaurus/babel@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/babel@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@babel/core': 7.29.13(supports-color@8.1.1)
       '@babel/generator': 7.29.15
@@ -6768,10 +6762,10 @@ snapshots:
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.15
       '@babel/traverse': 7.29.15(supports-color@8.1.1)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       babel-plugin-dynamic-import-node: 2.3.3
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -6796,12 +6790,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/bundler@4.0.0-canary-7110(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/bundler@4.0.0-canary-7130(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
       '@babel/core': 7.29.13(supports-color@8.1.1)
-      '@docusaurus/babel': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/babel': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@rspack/core': 2.3.3
       '@rspack/dev-server': 2.2.2(@rspack/core@2.3.3)(selfsigned@5.5.0)
       '@swc/html': 1.16.22
@@ -6840,17 +6834,17 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/core@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/core@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/babel': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/bundler': 4.0.0-canary-7110(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/glob': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/babel': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/bundler': 4.0.0-canary-7130(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/glob': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/react': 3.1.1(@types/react@19.3.3)(react@19.3.1)
       '@rspack/core': 2.3.3
       '@rspack/dev-server': 2.2.2(@rspack/core@2.3.3)(selfsigned@5.5.0)
@@ -6910,9 +6904,9 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/fs@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/fs@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       p-queue: 10.0.0
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -6937,9 +6931,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/glob@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/glob@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       chokidar: 3.6.0
       picomatch: 4.0.7
       tinyglobby: 0.2.17
@@ -6966,9 +6960,11 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/logger@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/infima@4.0.0-canary-7130': {}
+
+  '@docusaurus/logger@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -6992,12 +6988,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/mdx-loader@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/mdx-loader@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/mdx': 3.1.1(supports-color@8.1.1)
       '@slorber/remark-comment': 1.0.0
       astring: 1.9.0
@@ -7040,12 +7036,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/module-type-aliases@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/module-type-aliases@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/history': 4.7.11
-      '@types/react': 19.3.0
-      '@types/react-dom': 19.3.0(@types/react@19.3.0)
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
       '@types/react-router-config': 5.0.11
       '@types/react-router-dom': 5.3.3
       react: 19.3.1
@@ -7072,19 +7068,19 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/plugin-content-blog@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-content-blog@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/glob': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/module-type-aliases': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/theme-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/glob': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/module-type-aliases': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/theme-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       cheerio: 1.2.0
       combine-promises: 1.2.0
       feed: 6.0.0
@@ -7124,19 +7120,19 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-content-docs@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-content-docs@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/glob': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/module-type-aliases': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/theme-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/glob': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/module-type-aliases': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/theme-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/react-router-config': 5.0.11
       combine-promises: 1.2.0
       js-yaml: 5.5.0
@@ -7174,15 +7170,15 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-content-pages@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-content-pages@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/glob': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/glob': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
@@ -7214,12 +7210,12 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-css-cascade-layers@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-css-cascade-layers@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@mdx-js/react'
@@ -7250,12 +7246,12 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-debug@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-debug@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/module-type-aliases': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/module-type-aliases': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-json-view-lite: 2.5.0(react@19.3.1)
@@ -7287,11 +7283,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-google-gtag@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-google-gtag@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
@@ -7322,11 +7318,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-google-tag-manager@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-google-tag-manager@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
@@ -7357,20 +7353,20 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-sitemap@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-sitemap@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/glob': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/glob': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       lodash: 4.18.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      sitemap: 9.0.1
+      sitemap: 10.0.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@mdx-js/react'
@@ -7399,12 +7395,12 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-svgr@4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/plugin-svgr@4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@svgr/webpack': 8.1.0(supports-color@8.1.1)(typescript@7.0.2)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7437,22 +7433,22 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/preset-classic@4.0.0-canary-7110(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/preset-classic@4.0.0-canary-7130(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-content-blog': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-content-docs': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-content-pages': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-css-cascade-layers': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-debug': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-google-gtag': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-google-tag-manager': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-sitemap': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-svgr': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/theme-classic': 4.0.0-canary-7110(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/theme-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/theme-search-algolia': 4.0.0-canary-7110(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-content-blog': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-content-docs': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-content-pages': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-css-cascade-layers': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-debug': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-google-gtag': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-google-tag-manager': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-sitemap': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-svgr': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/theme-classic': 4.0.0-canary-7130(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/theme-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/theme-search-algolia': 4.0.0-canary-7130(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -7490,24 +7486,24 @@ snapshots:
       '@types/react': 19.3.3
       react: 19.3.1
 
-  '@docusaurus/theme-classic@4.0.0-canary-7110(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/theme-classic@4.0.0-canary-7130(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/module-type-aliases': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/plugin-content-blog': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-content-docs': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/plugin-content-pages': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/theme-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/theme-translations': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/infima': 4.0.0-canary-7130
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/module-type-aliases': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/plugin-content-blog': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-content-docs': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/plugin-content-pages': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/theme-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/theme-translations': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/react': 3.1.1(@types/react@19.3.3)(react@19.3.1)
       clsx: 2.1.1
       copy-text-to-clipboard: 3.2.2
-      infima: 0.2.0-alpha.45
       lodash: 4.18.1
       nprogress: 0.2.0
       postcss: 8.5.33
@@ -7544,14 +7540,14 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/theme-common@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/theme-common@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/mdx-loader': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/module-type-aliases': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/mdx-loader': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/module-type-aliases': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/history': 4.7.11
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       '@types/react-router-config': 5.0.11
       clsx: 2.1.1
       parse-numeric-range: 1.3.0
@@ -7580,18 +7576,18 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/theme-search-algolia@4.0.0-canary-7110(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
+  '@docusaurus/theme-search-algolia@4.0.0-canary-7130(@algolia/client-search@5.65.0)(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)':
     dependencies:
       '@algolia/autocomplete-core': 1.19.13(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)(search-insights@2.17.3)
       '@docsearch/react': 4.7.1(@algolia/client-search@5.65.0)(@types/react@19.3.3)(algoliasearch@5.65.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)
-      '@docusaurus/core': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/plugin-content-docs': 4.0.0-canary-7110(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/theme-classic': 4.0.0-canary-7110(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
-      '@docusaurus/theme-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/theme-translations': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-validation': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/core': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/plugin-content-docs': 4.0.0-canary-7130(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/theme-classic': 4.0.0-canary-7130(@swc/html@1.16.22)(@types/react@19.3.3)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(selfsigned@5.5.0)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.0.2)
+      '@docusaurus/theme-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/theme-translations': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-validation': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       algoliasearch: 5.65.0
       algoliasearch-helper: 3.30.3(algoliasearch@5.65.0)
       clsx: 2.1.1
@@ -7631,9 +7627,9 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/theme-translations@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/theme-translations@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -7657,16 +7653,16 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/tsconfig@4.0.0-canary-7110(typescript@7.0.2)':
+  '@docusaurus/tsconfig@4.0.0-canary-7130(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
 
-  '@docusaurus/types@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/types@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@mdx-js/mdx': 3.1.1(supports-color@8.1.1)
       '@types/history': 4.7.11
       '@types/mdast': 4.0.4
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       commander: 15.1.0
       joi: 18.3.2
       mdast-util-directive: 3.2.0(supports-color@8.1.1)
@@ -7695,9 +7691,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils-common@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/utils-common@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -7721,12 +7717,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils-validation@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/utils-validation@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/utils-common': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/utils-common': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       joi: 18.3.2
       js-yaml: 5.5.0
       lodash: 4.18.1
@@ -7753,12 +7749,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils@4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@docusaurus/utils@4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@11ty/gray-matter': 3.0.0
-      '@docusaurus/fs': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/logger': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@docusaurus/types': 4.0.0-canary-7110(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/fs': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/logger': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@docusaurus/types': 4.0.0-canary-7130(@swc/html@1.16.22)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       execa: 10.2.1
       github-slugger: 2.0.0
       jiti: 2.7.0
@@ -8630,10 +8626,6 @@ snapshots:
 
   '@types/range-parser@1.2.7': {}
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
-    dependencies:
-      '@types/react': 19.3.0
-
   '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
       '@types/react': 19.3.3
@@ -8654,10 +8646,6 @@ snapshots:
     dependencies:
       '@types/history': 4.7.11
       '@types/react': 19.3.3
-
-  '@types/react@19.3.0':
-    dependencies:
-      csstype: 3.2.4
 
   '@types/react@19.3.3':
     dependencies:
@@ -8938,8 +8926,6 @@ snapshots:
     dependencies:
       normalize-path: 3.0.0
       picomatch: 2.3.2
-
-  arg@5.0.2: {}
 
   argparse@2.0.1: {}
 
@@ -9931,8 +9917,6 @@ snapshots:
       resolve-from: 4.0.0
 
   indent-string@4.0.0: {}
-
-  infima@0.2.0-alpha.45: {}
 
   inherits@2.0.4: {}
 
@@ -11774,11 +11758,10 @@ snapshots:
 
   sisteransi@1.0.5: {}
 
-  sitemap@9.0.1:
+  sitemap@10.0.0:
     dependencies:
       '@types/node': 24.19.4
       '@types/sax': 1.2.7
-      arg: 5.0.2
       sax: 1.6.1
 
   skin-tone@2.0.0:
