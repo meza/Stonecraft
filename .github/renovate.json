@@ -44,8 +44,7 @@
     },
     {
       "matchPackageNames": [
-        "dev.kikugie.stonecutter:dev.kikugie.stonecutter.gradle.plugin",
-        "dev.architectury.loom:dev.architectury.loom.gradle.plugin"
+        "dev.kikugie.stonecutter:dev.kikugie.stonecutter.gradle.plugin"
       ],
       "semanticCommitType": "deps"
     },
@@ -78,8 +77,9 @@
     },
     {
       "matchPackageNames": [
-        "dev.architectury.loom:dev.architectury.loom.gradle.plugin"
+        "dev.architectury:architectury-loom"
       ],
+      "semanticCommitType": "deps",
       "minimumReleaseAge": null
     }
   ],
