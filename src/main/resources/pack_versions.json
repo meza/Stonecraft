@@ -2563,5 +2563,10 @@
     "datapack": 129,
     "resourcepack": 104,
     "releaseTime": "2026-12-14T14:09:59+00:00"
+  },
+  "26.4.1-rc-3": {
+    "datapack": 129,
+    "resourcepack": 104,
+    "releaseTime": "2026-12-15T14:17:22+00:00"
   }
 }
