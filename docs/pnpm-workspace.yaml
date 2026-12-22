@@ -5,3 +5,5 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   # Renovate security update: vitest@4.1.11
   - vitest@4.1.11
+  # Renovate security update: pnpm@12.10.0
+  - pnpm@12.10.0
