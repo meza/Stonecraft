@@ -50,7 +50,7 @@
     "typescript": "7.1.2",
     "vitest": "5.1.2",
     "vitest-axe": "0.1.0",
-    "webpack": "5.114.2"
+    "webpack": "5.114.3"
   },
   "engines": {
     "node": ">=24.15.0 <25"
